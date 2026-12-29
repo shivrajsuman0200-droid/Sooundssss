@@ -27,7 +27,7 @@ Sooundssss is a simple, interactive soundboard website where you can play differ
 Sooundssss/
 │
 ├── audios/
-│   ├── Fart and poop sound effect.mp3
+│   ├── Laughing sound effect.mp3
 │   └── ...
 │
 ├── index.html
